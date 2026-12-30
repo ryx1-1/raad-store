@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>متجر رعد | متجر ديسكورد الرقمي</title>
+
+<!-- خط Cairo من Google Fonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS -->
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+
+tailwind.config = {
+
+theme: {
+
+extend: {
+
+fontFamily: {
+
+cairo: ['Cairo', 'sans-serif'],
+
+},
+
+colors: {
+
+dark: {
+
+950: '#070b14',
+
+900: '#0b1120',
+
+850: '#111827',
+
+800: '#162033',
+
+700: '#1e2c46',
+
+},
+
+electric: {
+
+primary: '#009dff',
+
+cyan: '#00d4ff',
+
+deep: '#0066cc',
+
+}
+
+}
+
+}
+
+}
+
+}
+
+</script>
+
+<style>
+
+body {
+
+font-family: 'Cairo', sans-serif;
+
+background-color: #0b1120;
+
+color: #f8fafc;
+
+overflow-x: hidden;
+
+}
+
+
+
+/* تدرج البانر الرئيسي بالأزرق الكهربائي */
+
+.hero-bg {
+
+background: linear-gradient(135deg, #0066cc 0%, #009dff 50%, #00d4ff 100%);
+
+position: relative;
+
+overflow: hidden;
+
+}
+
+
+
+.hero-glow {
+
+background-image: radial-gradient(circle at 15% 25%, rgba(255, 255, 255, 0.25) 0%, transparent 45%),
+
+radial-gradient(circle at 85% 75%, rgba(0, 212, 255, 0.4) 0%, transparent 50%);
+
+}
+
+
+
+/* تصميم بطاقات المنتجات */
+
+.product-card {
+
+background: linear-gradient(180deg, #162033 0%, #111827 100%);
+
+border: 1px solid rgba(0, 157, 255, 0.16);
+
+transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+
+}
+
+
+
+.product-card:hover {
+
+border-color: #00d4ff;
+
+box-shadow: 0 0 24px rgba(0, 157, 255, 0.25), 0 12px 28px rgba(0, 0, 0, 0.4);
+
+transform: translateY(-4px);
+
+}
+
+
+
+/* شريط التمرير المخصص */
+
+::-webkit-scrollbar {
+
+width: 8px;
+
+height: 8px;
+
+}
+
+::-webkit-scrollbar-track {
+
+background: #0b1120;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+background: #1e2c46;
+
+border-radius: 9999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+background: #009dff;
+
+}
+
+
+
+/* حركة الإشعارات */
+
+@keyframes toastIn {
+
+0% { transform: translateY(20px) scale(0.95); opacity: 0; }
+
+100% { transform: translateY(0) scale(1); opacity: 1; }
+
+}
+
+.toast-item {
+
+animation: toastIn 0.25s ease-out forwards;
+
+}
+
+
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+</style>
+
+</head>
+
+<body class="min-h-screen flex flex-col selection:bg-electric-primary selection:text-white">... (2 KB left)
